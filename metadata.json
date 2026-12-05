@@ -1,0 +1,8 @@
+{
+  "name": "VALUEGUARDS",
+  "description": "Personal finance management platform for tracking income, expenses, budgets, subscriptions, loans, EMI schedules, bills, savings goals, and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
